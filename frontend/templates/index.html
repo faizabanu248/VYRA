@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VYRA | Media Downloader</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">VYRA<span>.</span></div>
+        <div class="nav-label">MEDIA DOWNLOADER</div>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="badge">✦ SMART MEDIA EXPERIENCE</div>
+
+            <h1>
+                Your media.<br>
+                <span>Your way.</span>
+            </h1>
+
+            <p class="description">
+                A simple and modern way to manage media
+                you own or have permission to download.
+            </p>
+
+            <div class="download-card" id="downloader">
+
+                <label for="mediaUrl">Paste your media URL</label>
+
+                <div class="input-group">
+
+                    <input
+                        type="url"
+                        id="mediaUrl"
+                        placeholder="https://example.com/media"
+                    >
+
+                    <button id="pasteBtn" class="paste-btn">
+                        Paste
+                    </button>
+
+                </div>
+
+                <button id="infoBtn" class="primary-btn">
+                    Get Media Information →
+                </button>
+
+                <div id="message" class="message"></div>
+
+                <div id="mediaResult"></div>
+
+                <div id="downloadProgress" class="progress-container"
+                    hidden>
+
+                    <div class="progress-info">
+                        <span id="progressText">Preparing...</span>
+                        <span id="progressPercent">0%</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="progressBar" class="progress-bar"></div>
+                    </div>
+
+                </div>
+
+                <a id="downloadLink" class="primary-btn download-link"
+                    hidden>
+                    Save Downloaded File ↓
+                </a>
+
+            </div>
+
+            <p class="permission-note">
+                ✓ Only download content you own or have permission to use.
+            </p>
+
+        </section>
+
+
+        <section class="features">
+
+            <div class="section-heading">
+                <span>WHY VYRA?</span>
+                <h2>Everything made simple.</h2>
+                <p>A clean experience designed around you.</p>
+            </div>
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Experience</h3>
+                    <p>A streamlined workflow for easy media processing.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">◇</div>
+                    <h3>Simple Interface</h3>
+                    <p>No complicated steps. Just paste your link and get started.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⬡</div>
+                    <h3>Smart Processing</h3>
+                    <p>Retrieve media information and select supported formats.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">VYRA<span>.</span></div>
+        <p>Designed for simplicity. Built for speed.</p>
+        <p>© 2026 VYRA. All rights reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
